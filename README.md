@@ -25,4 +25,4 @@ The AI/ML methods of interest are:
 
 ---
 Links to Google Colab and Canva Slides:
-https://www.canva.com/design/DAHdTE1l_ZA/4W74hfCDt7YTfheZnw-f7A/edit?ui=e30
+https://canva.link/ajnuksb1nipobdc
