@@ -24,7 +24,7 @@
           <a
             href="#ProbStateMotive"
             class="rounded-xs transition hover:text-gray-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-600 dark:hover:text-white dark:focus-visible:outline-violet-300"
-            >Problem Statement</a
+            >Problem</a
           >
         </li>
         <li>
@@ -39,6 +39,20 @@
             href="#methods"
             class="rounded-xs transition hover:text-gray-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-600 dark:hover:text-white dark:focus-visible:outline-violet-300"
             >Methods</a
+          >
+        </li>
+        <li>
+          <a
+            href="#testing-env"
+            class="rounded-xs transition hover:text-gray-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-600 dark:hover:text-white dark:focus-visible:outline-violet-300"
+            >Testing</a
+          >
+        </li>
+        <li>
+          <a
+            href="#results-discussions"
+            class="rounded-xs transition hover:text-gray-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-600 dark:hover:text-white dark:focus-visible:outline-violet-300"
+            >Results</a
           >
         </li>
       </ul>
@@ -508,7 +522,7 @@
     </div>
   </section>
 
-  <section id="dataset" class="mx-auto max-w-5xl scroll-mt-16 px-4 py-16 sm:px-6 sm:py-20">
+  <section id="testing-env" class="mx-auto max-w-5xl scroll-mt-16 px-4 py-16 sm:px-6 sm:py-20">
     <div class="grid gap-12 sm:grid-cols-5 sm:items-start">
       <div class="sm:col-span-2">
         <p class="text-2xl font-medium text-violet-600 dark:text-violet-300">Testing Environment</p>
@@ -586,6 +600,215 @@
             Diagonal Step Cost &radic;2
           </li>
         </ul>
+      </div>
+    </div>
+  </section>
+
+  <section
+    id="results-discussions"
+    class="scroll-mt-16 border-t border-gray-100 bg-gray-50 dark:border-gray-800 dark:bg-gray-800"
+  >
+    <div class="mx-auto max-w-5xl px-4 py-16 sm:px-6 sm:py-20">
+      <div class="max-w-lg">
+        <p class="text-md font-medium text-violet-600 dark:text-violet-300">Results & Discussion</p>
+    </div>
+    
+    <div class="mt-12 space-y-16">
+        <article
+          class="group relative grid items-center gap-8 rounded-lg has-[a:focus-visible]:outline-2 has-[a:focus-visible]:outline-offset-8 has-[a:focus-visible]:outline-violet-600 sm:grid-cols-2 sm:gap-12 dark:has-[a:focus-visible]:outline-violet-300"
+        >
+          <!-- <img
+            alt=""
+            src="https://d3tyjtqxpxwenc.cloudfront.net/nYlLYm/Relic_Site_Logo_On_Dark_v250724_b9c9cb628c.webp"
+            class="w-full rounded-lg object-cover"
+          /> -->
+          <div class="sm:order-last">
+          <img
+            alt=""
+            src="images/running_code.png"
+            class="w-full rounded-lg object-cover"
+          />
+          </div>
+
+          <div>
+            <p
+              class="text-xs font-medium tracking-wide text-gray-500 uppercase dark:text-gray-400"
+            >
+              Running the Code
+            </p>
+
+            <h3 class="mt-2 text-xl font-semibold text-gray-900 dark:text-white">
+              <a
+                class="after:absolute after:inset-0 focus-visible:outline-2 focus-visible:outline-transparent"
+                >Saves to .csv files</a
+              >
+            </h3>
+
+            <p class="mt-3 text-gray-600 dark:text-gray-300">
+              Runs through the .map and .scen files to run the different methods and check its suboptimality, expanded nodes, and runtime.
+            </p>
+          </div>
+        </article>
+
+        <article
+          class="group relative grid items-center gap-8 rounded-lg has-[a:focus-visible]:outline-2 has-[a:focus-visible]:outline-offset-8 has-[a:focus-visible]:outline-violet-600 sm:grid-cols-1 sm:gap-12 dark:has-[a:focus-visible]:outline-violet-300"
+        >
+            <img
+              alt=""
+              src="images/results_table.png"
+              class="w-full rounded-lg object-cover"
+            />
+            <div>
+            <p
+              class="text-xs font-medium tracking-wide text-gray-500 uppercase dark:text-gray-400"
+            >
+              Table Form
+            </p>
+
+            <h3 class="mt-2 text-xl font-semibold text-gray-900 dark:text-white">
+              <a
+                class="after:absolute after:inset-0 focus-visible:outline-2 focus-visible:outline-transparent"
+                >ca_cave.map, ca_cavern1_haunted.map, & ca_caverns1.map's results</a
+              >
+            </h3>
+
+            <p class="mt-3 text-gray-600 dark:text-gray-300">
+              Only 3 Benchmarks were able to finish on time before the presentation.
+            </p>
+          </div>
+        </article>
+
+        <article
+          class="group relative grid items-center gap-8 rounded-lg has-[a:focus-visible]:outline-2 has-[a:focus-visible]:outline-offset-8 has-[a:focus-visible]:outline-violet-600 sm:grid-cols-2 sm:gap-12 dark:has-[a:focus-visible]:outline-violet-300"
+        >
+          <div class="sm:order-last">
+          <img
+            alt=""
+            src="images/chart_suboptimality.png"
+            class="w-full rounded-lg object-cover"
+          />
+          </div>
+
+          <div>
+            <p
+              class="text-xs font-medium tracking-wide text-gray-500 uppercase dark:text-gray-400"
+            >
+              Suboptimality
+            </p>
+
+            <h3 class="mt-2 text-xl font-semibold text-gray-900 dark:text-white">
+              <a
+                class="after:absolute after:inset-0 focus-visible:outline-2 focus-visible:outline-transparent"
+                >Euclidean Octile is Optimal</a
+              >
+            </h3>
+            <!-- <p class="mt-3 text-gray-600 dark:text-gray-300">
+              Players of every skill level praise StarCraft II for its impeccable pathfinding.
+              Looking into their GDC talk from 2011, they used a modified version of A*,
+              but their other systems and their implementations are what elevate their pathfinding.
+            </p> -->
+            <ul class="mt-4 mb-4 flex flex-wrap gap-2">
+            <li
+                class="bg-gray-100 px-3 py-1 text-sm font-medium text-gray-700 dark:bg-gray-800 dark:text-gray-200"
+            >
+                The 4-directional algorithms had high suboptimality due to the MovingAI Benchmarks being in octile form
+            </li>
+            <li
+                class="bg-gray-100 px-3 py-1 text-sm font-medium text-gray-700 dark:bg-gray-800 dark:text-gray-200"
+            >
+                Manhattan Octile is slightly suboptimal due to overestimating the true cost of a diagonal move. <br>
+                &radic;2 < |1| + |1| <br>
+                &radic;2 < 2
+            </li>
+            </ul>
+          </div>
+        </article>
+
+        <article
+          class="group relative grid items-center gap-8 rounded-lg has-[a:focus-visible]:outline-2 has-[a:focus-visible]:outline-offset-8 has-[a:focus-visible]:outline-violet-600 sm:grid-cols-2 sm:gap-12 dark:has-[a:focus-visible]:outline-violet-300"
+        >
+          <img
+            alt=""
+            src="images/chart_states_expanded.png"
+            class="w-full rounded-lg object-cover"
+          />
+
+          <div>
+            <p
+              class="text-xs font-medium tracking-wide text-gray-500 uppercase dark:text-gray-400"
+            >
+              States Expanded
+            </p>
+
+            <h3 class="mt-2 text-xl font-semibold text-gray-900 dark:text-white">
+              <a
+                class="after:absolute after:inset-0 focus-visible:outline-2 focus-visible:outline-transparent"
+                >Manhattan Octile was best</a
+              >
+            </h3>
+            <!-- <p class="mt-3 text-gray-600 dark:text-gray-300">
+              Players of every skill level praise StarCraft II for its impeccable pathfinding.
+              Looking into their GDC talk from 2011, they used a modified version of A*,
+              but their other systems and their implementations are what elevate their pathfinding.
+            </p> -->
+            <ul class="mt-4 mb-4 flex flex-wrap gap-2">
+            <li
+                class="bg-gray-100 px-3 py-1 text-sm font-medium text-gray-700 dark:bg-gray-800 dark:text-gray-200"
+            >
+                Manhattan Octile had the fewest states explored, while BFS had the most.
+            </li>
+            </ul>
+          </div>
+        </article>
+
+        <article
+          class="group relative grid items-center gap-8 rounded-lg has-[a:focus-visible]:outline-2 has-[a:focus-visible]:outline-offset-8 has-[a:focus-visible]:outline-violet-600 sm:grid-cols-2 sm:gap-12 dark:has-[a:focus-visible]:outline-violet-300"
+        >
+          <div class="sm:order-last">
+          <img
+            alt=""
+            src="images/chart_runtime_ms.png"
+            class="w-full rounded-lg object-cover"
+          />
+          </div>
+
+          <div>
+            <p
+              class="text-xs font-medium tracking-wide text-gray-500 uppercase dark:text-gray-400"
+            >
+              Runtime
+            </p>
+
+            <h3 class="mt-2 text-xl font-semibold text-gray-900 dark:text-white">
+              <a
+                class="after:absolute after:inset-0 focus-visible:outline-2 focus-visible:outline-transparent"
+                >BFS was Best? WHY?</a
+              >
+            </h3>
+            <!-- <p class="mt-3 text-gray-600 dark:text-gray-300">
+              Players of every skill level praise StarCraft II for its impeccable pathfinding.
+              Looking into their GDC talk from 2011, they used a modified version of A*,
+              but their other systems and their implementations are what elevate their pathfinding.
+            </p> -->
+            <ul class="mt-4 mb-4 flex flex-wrap gap-2">
+            <li
+                class="bg-gray-100 px-3 py-1 text-sm font-medium text-gray-700 dark:bg-gray-800 dark:text-gray-200"
+            >
+                The 4-directional algorithms had fewer neighbors to go through.
+            </li>
+            <li
+                class="bg-gray-100 px-3 py-1 text-sm font-medium text-gray-700 dark:bg-gray-800 dark:text-gray-200"
+            >
+                The deque() optimization from my 2-year old BFS proved to be effective.
+            </li>
+            <li
+                class="bg-gray-100 px-3 py-1 text-sm font-medium text-gray-700 dark:bg-gray-800 dark:text-gray-200"
+            >
+                Further optimizations for my A* algorithm implementation are needed.
+            </li>
+            </ul>
+          </div>
+        </article>
       </div>
     </div>
   </section>
