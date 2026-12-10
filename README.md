@@ -20,4 +20,9 @@ The AI/ML methods of interest are:
 3. Download the .ipynb file from https://github.com/rammeneses/170_proj.git
 4. Go to Google Colab (https://colab.research.google.com/) and upload the .ipynb file
 5. Upload the .map and .scen files to the Google Colab Notebook
-6. Press Run All
+6. Run the benchmarks code block (code block 1)
+7. Run the 2 evaluation code blocks after running (code block 1)
+
+---
+Links to Google Colab and Canva Slides:
+https://www.canva.com/design/DAHdTE1l_ZA/4W74hfCDt7YTfheZnw-f7A/edit?ui=e30
