@@ -287,66 +287,105 @@
   <section id="dataset" class="mx-auto max-w-5xl scroll-mt-16 px-4 py-16 sm:px-6 sm:py-20">
     <div class="grid gap-12 sm:grid-cols-5 sm:items-start">
       <div class="sm:col-span-2">
+        <p class="text-2xl font-medium text-violet-600 dark:text-violet-300">Dataset</p>
+        <br>
         <img
           alt=""
-          src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&q=80&w=800"
-          class="aspect-square w-full rounded-lg object-cover"
+          src="https://movingai.com/images/mai3.png"
+          class="w-full rounded-lg object-cover"
         />
       </div>
 
       <div class="sm:col-span-3">
-        <p class="text-sm font-medium text-violet-600 dark:text-violet-300">About</p>
+        <p class="text-sm font-medium text-violet-600 dark:text-violet-300"></p>
 
         <h2 class="mt-2 text-2xl font-semibold text-gray-900 sm:text-3xl dark:text-white">
-          Seven years in, still happiest in the messy middle of a project.
+          MovingAI Lab 2D Pathfinding Benchmarks
         </h2>
 
         <p class="mt-4 text-gray-600 dark:text-gray-300">
-          I spent four years as an in-house designer at two Series A startups before going
-          independent in 2021. Now I work with two or three teams a year, usually stepping in
-          right after a fundraise or right before one, when product decisions carry the most
-          weight.
+          <span class="font-bold">Dragon Age 2 Maps Set</span><br>
+          Disclaimer: I only got to run the chosen methods on 3 maps and 3 scenarios.
         </p>
 
         <dl
           class="mt-8 grid grid-cols-3 gap-4 border-t border-gray-200 pt-8 dark:border-gray-700"
         >
           <div>
-            <dt class="text-xs text-gray-500 dark:text-gray-400">Years independent</dt>
-            <dd class="mt-1 text-2xl font-semibold text-gray-900 dark:text-white">4</dd>
+            <dt class="text-xs text-gray-500 dark:text-gray-400">ca_cave.map (277x183)</dt>
+            <dd class="mt-1 text-2xl font-semibold text-gray-900 dark:text-white">580 scenarios</dd>
           </div>
 
           <div>
-            <dt class="text-xs text-gray-500 dark:text-gray-400">Products shipped</dt>
-            <dd class="mt-1 text-2xl font-semibold text-gray-900 dark:text-white">23</dd>
+            <dt class="text-xs text-gray-500 dark:text-gray-400">ca_cavern1_haunted.map (597x324)</dt>
+            <dd class="mt-1 text-2xl font-semibold text-gray-900 dark:text-white">2180 scenarios</dd>
           </div>
 
           <div>
-            <dt class="text-xs text-gray-500 dark:text-gray-400">Repeat clients</dt>
-            <dd class="mt-1 text-2xl font-semibold text-gray-900 dark:text-white">9</dd>
+            <dt class="text-xs text-gray-500 dark:text-gray-400">ca_caverns1.map (596x324)</dt>
+            <dd class="mt-1 text-2xl font-semibold text-gray-900 dark:text-white">2200 scenarios</dd>
           </div>
         </dl>
-
-        <ul class="mt-8 flex flex-wrap gap-2">
+        <br>
+        <p class="text-sm font-medium text-violet-600 dark:text-violet-300">Features</p>
+        <p class="text-xs text-gray-500 dark:text-gray-400"><br>.map files</p>
+        <ul class="mt-4 mb-4 flex flex-wrap gap-2">
           <li
             class="rounded-full bg-gray-100 px-3 py-1 text-xs font-medium text-gray-700 dark:bg-gray-800 dark:text-gray-200"
           >
-            Product strategy
+            2D ASCII Grids
           </li>
           <li
             class="rounded-full bg-gray-100 px-3 py-1 text-xs font-medium text-gray-700 dark:bg-gray-800 dark:text-gray-200"
           >
-            Design systems
+            Passable Terrain: "." and "G"
           </li>
           <li
             class="rounded-full bg-gray-100 px-3 py-1 text-xs font-medium text-gray-700 dark:bg-gray-800 dark:text-gray-200"
           >
-            User research
+            Obstacles/Impassable Terrain: "@", "O", "T", and "W" 
+          </li>
+        </ul>
+        <p class="text-xs text-gray-500 dark:text-gray-400"><br>.scen files</p>
+        <ul class="mt-4 mb-4 flex flex-wrap gap-2">
+          <li
+            class="rounded-full bg-gray-100 px-3 py-1 text-xs font-medium text-gray-700 dark:bg-gray-800 dark:text-gray-200"
+          >
+            Start Coordinates (x,y)
           </li>
           <li
             class="rounded-full bg-gray-100 px-3 py-1 text-xs font-medium text-gray-700 dark:bg-gray-800 dark:text-gray-200"
           >
-            Figma &amp; code
+            Goal Coordinates (x,y)
+          </li>
+          <li
+            class="rounded-full bg-gray-100 px-3 py-1 text-xs font-medium text-gray-700 dark:bg-gray-800 dark:text-gray-200"
+          >
+            Difficulty Buckets
+          </li>
+          <li
+            class="rounded-full bg-gray-100 px-3 py-1 text-xs font-medium text-gray-700 dark:bg-gray-800 dark:text-gray-200"
+          >
+            Optimal Path Length
+          </li>
+        </ul>
+        
+        <br>
+        <p class="text-sm font-medium text-violet-600 dark:text-violet-300">Target</p>
+        <p class="mt-4 text-gray-600 dark:text-gray-300">
+          A valid path from start to goal, evaluated against the benchmark's optimal path length.
+        </p>
+        <p class="mt-4 text-sm font-medium text-violet-600 dark:text-violet-300">Preprocessing Steps</p>
+        <ul class="mt-4 mb-4 flex flex-wrap gap-2">
+          <li
+            class="bg-gray-100 px-3 py-1 text-xs font-medium text-gray-700 dark:bg-gray-800 dark:text-gray-200"
+          >
+            Stripped the 4-line MovingAI .map header and converted ASCII characters into a boolean passability grid (True for . and G, False otherwise).
+          </li>
+          <li
+            class="bg-gray-100 px-3 py-1 text-xs font-medium text-gray-700 dark:bg-gray-800 dark:text-gray-200"
+          >
+            Converted .scen (x, y) coordinates into (row, col) indexing (y, x) to match Python 2D list indexing.
           </li>
         </ul>
       </div>
@@ -409,14 +448,14 @@
 
       <div class="mt-8 flex flex-wrap items-center justify-center gap-4">
         <a
-          href="#"
+          href="https://github.com/rammeneses/170_proj"
           class="rounded-md bg-white px-6 py-3 text-sm font-medium text-gray-900 transition hover:bg-gray-100"
         >
           GitHub
         </a>
 
         <a
-          href="#"
+          href="https://canva.link/ajnuksb1nipobdc"
           class="rounded-md border border-gray-700 px-6 py-3 text-sm font-medium text-white transition hover:bg-gray-800 dark:border-gray-600 dark:hover:bg-gray-700"
         >
           Canva Slides
