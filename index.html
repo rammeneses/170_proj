@@ -55,6 +55,13 @@
             >Results</a
           >
         </li>
+        <li>
+          <a
+            href="#conclusion"
+            class="rounded-xs transition hover:text-gray-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-600 dark:hover:text-white dark:focus-visible:outline-violet-300"
+            >Conclusion</a
+          >
+        </li>
       </ul>
     </nav>
 
@@ -119,6 +126,27 @@
           href="#methods"
           class="block rounded-lg px-3 py-2 text-gray-600 hover:bg-gray-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-600 dark:text-gray-300 dark:hover:bg-gray-800 dark:focus-visible:outline-violet-300"
           >Methods</a
+        >
+      </li>
+      <li>
+        <a
+          href="#testing-env"
+          class="block rounded-lg px-3 py-2 text-gray-600 hover:bg-gray-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-600 dark:text-gray-300 dark:hover:bg-gray-800 dark:focus-visible:outline-violet-300"
+          >Testing Environment</a
+        >
+      </li>
+      <li>
+        <a
+          href="#results-discussions"
+          class="block rounded-lg px-3 py-2 text-gray-600 hover:bg-gray-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-600 dark:text-gray-300 dark:hover:bg-gray-800 dark:focus-visible:outline-violet-300"
+          >Results and Discussions</a
+        >
+      </li>
+      <li>
+        <a
+          href="#conclusion"
+          class="block rounded-lg px-3 py-2 text-gray-600 hover:bg-gray-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-600 dark:text-gray-300 dark:hover:bg-gray-800 dark:focus-visible:outline-violet-300"
+          >Conclusion</a
         >
       </li>
     </ul>
@@ -847,7 +875,35 @@
     </div>
   </section>
 
-  <section class="border-t border-gray-100 bg-gray-50 dark:border-gray-800 dark:bg-gray-800">
+  <section id="conclusion" class="mx-auto max-w-5xl scroll-mt-16 px-4 py-16 sm:px-6 sm:py-20">
+    <div class="">
+      <p class="text-2xl font-medium text-violet-600 dark:text-violet-300">Conclusion</p>
+
+      <div class="sm:col-span-3">
+        <p class="text-sm font-medium text-violet-600 dark:text-violet-300"></p>
+
+        <ul class="mt-4 mb-4 flex flex-wrap gap-2">
+          <li
+            class="rounded-full bg-gray-100 px-3 py-1 text-xl font-medium text-gray-700 dark:bg-gray-800 dark:text-gray-200"
+          >
+            Informed search (A*) significantly outperforms uninformed search (BFS) in both states expanded and Optimality on large Dragon Age 2 maps.
+          </li>
+          <li
+            class="rounded-full bg-gray-100 px-3 py-1 text-xl font-medium text-gray-700 dark:bg-gray-800 dark:text-gray-200"
+          >
+            A* Euclidean (Octile) is the best choice when guaranteed optimal paths are required.
+          </li>
+          <li
+            class="rounded-full bg-gray-100 px-3 py-1 text-xl font-medium text-gray-700 dark:bg-gray-800 dark:text-gray-200"
+          >
+            A* Manhattan (Octile) is the best choice when speed and low memory/expansion count matter more than strict optimality.
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- <section class="border-t border-gray-100 bg-gray-50 dark:border-gray-800 dark:bg-gray-800">
     <div class="mx-auto max-w-3xl px-4 py-16 sm:px-6 sm:py-20">
       <figure class="text-center">
         <svg
@@ -886,7 +942,7 @@
         </figcaption>
       </figure>
     </div>
-  </section>
+  </section> -->
 
   <section id="links" class="mx-auto max-w-5xl scroll-mt-16 px-4 py-16 sm:px-6 sm:py-20">
     <div
@@ -925,34 +981,9 @@
     class="mx-auto flex max-w-5xl flex-col items-center gap-4 px-4 py-8 sm:flex-row sm:justify-between sm:px-6"
   >
     <p class="text-sm text-gray-500 dark:text-gray-400">
-      &copy; 2026 Guillermo de la Cruz. Lisbon, Portugal.
+      &copy; 2026 Raphael Andrei Meneses
     </p>
 
-    <nav aria-label="Social">
-      <ul class="flex items-center gap-5">
-        <li>
-          <a
-            href="#"
-            class="rounded-xs text-sm text-gray-500 transition hover:text-gray-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-600 dark:text-gray-400 dark:hover:text-white dark:focus-visible:outline-violet-300"
-            >Dribbble</a
-          >
-        </li>
-        <li>
-          <a
-            href="#"
-            class="rounded-xs text-sm text-gray-500 transition hover:text-gray-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-600 dark:text-gray-400 dark:hover:text-white dark:focus-visible:outline-violet-300"
-            >LinkedIn</a
-          >
-        </li>
-        <li>
-          <a
-            href="#"
-            class="rounded-xs text-sm text-gray-500 transition hover:text-gray-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-600 dark:text-gray-400 dark:hover:text-white dark:focus-visible:outline-violet-300"
-            >Read.cv</a
-          >
-        </li>
-      </ul>
-    </nav>
   </div>
 </footer>
 
